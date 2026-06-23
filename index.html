@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>金脈鑑定｜あなたの“お金の流れ”を止めているブロックを無料で読み解く</title>
+<meta name="description" content="生年月日と3つの質問で、あなたの“お金の流れ”を止めているたった1つのブロックを無料で鑑定。波動を整え、お金が巡る私になる第一歩を。" />
+
+<!-- OGP -->
+<meta property="og:title" content="金脈鑑定｜あなたのお金のブロックを無料で読み解く" />
+<meta property="og:description" content="生年月日と3つの質問で、あなたの“お金の流れ”を止めているブロックを無料鑑定。" />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- 背景アニメーション -->
+<canvas id="starfield" aria-hidden="true"></canvas>
+<div class="bg-aurora" aria-hidden="true"></div>
+
+<!-- ===== ヘッダー ===== -->
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">✦</span>
+    <span class="brand-name">金脈鑑定</span>
+  </div>
+  <a href="#shindan" class="header-cta">無料で鑑定する</a>
+</header>
+
+<main>
+
+  <!-- ===== Hero（入口：スピ濃いめ） ===== -->
+  <section class="hero" id="top">
+    <div class="hero-inner reveal">
+      <p class="hero-eyebrow">― あなたの生まれ持った“金脈”を読み解く ―</p>
+      <h1 class="hero-title">
+        お金が巡らないのは、<br />
+        <span class="grad-text">あなたのせいじゃない。</span>
+      </h1>
+      <p class="hero-lead">
+        がんばっているのに、なぜかお金が貯まらない。<br />
+        受け取るのが、どこか怖い。<br />
+        それは「生まれた日」に刻まれた“お金の流れ”を、<br class="sp-only" />たった1つの<strong>ブロック</strong>がせき止めているから。
+      </p>
+      <p class="hero-sub">
+        生年月日と3つの質問で、あなたの波動を読み解きます。<br />
+        所要時間は約1分。もちろん<strong>無料</strong>です。
+      </p>
+      <a href="#shindan" class="btn btn-primary btn-lg">
+        <span>今すぐ無料で金脈を鑑定する</span>
+        <em>― 1分でわかる ―</em>
+      </a>
+      <ul class="hero-badges">
+        <li>🔮 生年月日で個別鑑定</li>
+        <li>📩 結果はメールで詳しく</li>
+        <li>🎁 完全無料</li>
+      </ul>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ===== 共感パート ===== -->
+  <section class="empathy">
+    <div class="container reveal">
+      <h2 class="section-title">こんな“お金のモヤモヤ”、ありませんか？</h2>
+      <div class="empathy-grid">
+        <div class="empathy-card">「収入はそこそこあるはずなのに、<br />なぜか手元に残らない」</div>
+        <div class="empathy-card">「お金を使うと、<br />いつも罪悪感がついてくる」</div>
+        <div class="empathy-card">「“私なんて”が口ぐせで、<br />受け取るのが申し訳ない」</div>
+        <div class="empathy-card">「いくらあっても、<br />漠然とした不安が消えない」</div>
+      </div>
+      <p class="empathy-note">
+        どれも、あなたの努力不足ではありません。<br />
+        <strong>お金との付き合い方の“クセ（ブロック）”</strong>が、流れを止めているだけ。<br />
+        まずは、自分のブロックがどれなのかを知ることから始めましょう。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 診断フロー ===== -->
+  <section class="shindan" id="shindan">
+    <div class="container">
+      <div class="shindan-stage" id="stage">
+
+        <!-- Intro -->
+        <div class="step is-active" data-step="intro">
+          <div class="step-card">
+            <p class="step-eyebrow">無料 金脈鑑定</p>
+            <h2 class="step-title">あなたの“お金のブロック”を<br />読み解きます</h2>
+            <p class="step-desc">
+              生年月日から導く「金脈タイプ」と、3つの質問で、<br />
+              あなたの流れを止めているブロックを鑑定します。
+            </p>
+            <button class="btn btn-primary" data-action="start">鑑定をはじめる</button>
+            <p class="step-mini">※途中で個人情報の入力は不要。最後に結果の受け取り方をご案内します。</p>
+          </div>
+        </div>
+
+        <!-- Step: 生年月日 -->
+        <div class="step" data-step="birth">
+          <div class="step-card">
+            <div class="step-progress"><span style="width:25%"></span></div>
+            <p class="step-eyebrow">STEP 1 / 4</p>
+            <h2 class="step-title">あなたの生年月日を<br />教えてください</h2>
+            <p class="step-desc">生まれた日に刻まれた“金脈”を読み解きます。</p>
+            <div class="birth-fields">
+              <label>年
+                <select id="birthYear"></select>
+              </label>
+              <label>月
+                <select id="birthMonth"></select>
+              </label>
+              <label>日
+                <select id="birthDay"></select>
+              </label>
+            </div>
+            <p class="field-error" id="birthError" hidden>生年月日をすべて選んでください。</p>
+            <button class="btn btn-primary" data-action="birth-next">次へ</button>
+          </div>
+        </div>
+
+        <!-- Step: Q1〜Q3 はJSで動的生成 -->
+        <div class="step" data-step="questions">
+          <div class="step-card">
+            <div class="step-progress"><span id="qProgress" style="width:40%"></span></div>
+            <p class="step-eyebrow" id="qEyebrow">STEP 2 / 4</p>
+            <h2 class="step-title" id="qTitle"></h2>
+            <div class="options" id="qOptions"></div>
+          </div>
+        </div>
+
+        <!-- Step: 鑑定中 -->
+        <div class="step" data-step="loading">
+          <div class="step-card loading-card">
+            <div class="orb"></div>
+            <h2 class="step-title">あなたの波動を<br />読み取っています…</h2>
+            <p class="loading-text" id="loadingText">生まれた日の金脈を解析中…</p>
+          </div>
+        </div>
+
+        <!-- Step: 結果（やさしいロジック） -->
+        <div class="step" data-step="result">
+          <div class="step-card result-card">
+            <p class="result-eyebrow">あなたの鑑定結果</p>
+            <p class="result-type-name" id="resultTypeName"></p>
+            <h2 class="result-block-name" id="resultBlockName"></h2>
+            <div class="result-meta">
+              <span id="resultLifePath"></span>
+              <span id="resultStar"></span>
+            </div>
+
+            <div class="result-body">
+              <h3>あなたの“お金のクセ”</h3>
+              <p id="resultSummary"></p>
+
+              <h3>なぜ、お金が巡りにくくなるの？</h3>
+              <p id="resultLogic"></p>
+
+              <h3>今日からできる、小さな一歩</h3>
+              <p id="resultStep"></p>
+            </div>
+
+            <div class="result-divider"><span>ここから先が、本当に大切なところ</span></div>
+
+            <p class="result-teaser" id="resultTeaser"></p>
+
+            <button class="btn btn-primary btn-lg" data-action="to-form">
+              <span>無料で「詳しい鑑定結果」を受け取る</span>
+              <em>― メールでお届けします ―</em>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step: メール＆メルマガ登録フォーム -->
+        <div class="step" data-step="form">
+          <div class="step-card form-card">
+            <p class="step-eyebrow">あと少しで完了です</p>
+            <h2 class="step-title">詳しい鑑定結果を<br />メールで受け取る</h2>
+            <p class="step-desc" id="formLead"></p>
+
+            <form id="leadForm" novalidate>
+              <label class="field">
+                <span class="field-label">お名前（ニックネーム可）<i>必須</i></span>
+                <input type="text" name="name" id="fName" placeholder="例：ゆりこ" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span class="field-label">メールアドレス<i>必須</i></span>
+                <input type="email" name="email" id="fEmail" placeholder="例：example@mail.com" autocomplete="email" inputmode="email" required />
+                <small class="field-help">この宛先に、あなた専用の詳しい鑑定結果をお届けします。</small>
+              </label>
+
+              <label class="check">
+                <input type="checkbox" name="newsletter" id="fNews" checked />
+                <span>
+                  <strong>「お金が巡る人の習慣」メルマガ</strong>を受け取る（無料・いつでも解除可）<br />
+                  <small>お金のブロックをやさしく外していくヒントを、定期的にお届けします。</small>
+                </span>
+              </label>
+
+              <label class="check check-required">
+                <input type="checkbox" name="agree" id="fAgree" required />
+                <span>
+                  <a href="#policy">プライバシーの取り扱い</a>に同意します<i>必須</i>
+                </span>
+              </label>
+
+              <p class="field-error" id="formError" hidden></p>
+
+              <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                <span>鑑定結果を受け取る</span>
+              </button>
+              <p class="step-mini">※迷惑メール対策で、結果が迷惑メールフォルダに入る場合があります。</p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Step: 完了 -->
+        <div class="step" data-step="thanks">
+          <div class="step-card thanks-card">
+            <div class="check-anim">✓</div>
+            <h2 class="step-title">受け付けました！</h2>
+            <p class="step-desc">
+              ご登録のメールアドレスに、<br />
+              あなた専用の詳しい鑑定結果をお届けします。<br />
+              （数分〜数時間でお届けします）
+            </p>
+            <p class="thanks-note" id="thanksNote"></p>
+            <a href="#offer" class="btn btn-primary">ブロックを外す方法を見てみる</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 有料コンテンツへのクロージング ===== -->
+  <section class="offer" id="offer">
+    <div class="container reveal">
+      <p class="offer-eyebrow">― 鑑定で“ブロック”がわかったあなたへ ―</p>
+      <h2 class="section-title">
+        知るだけで終わらせない。<br />
+        <span class="grad-text">“お金が巡る私”に変わる</span>ために。
+      </h2>
+      <p class="offer-lead">
+        ブロックは、正体さえわかれば、ひとつずつ外していけます。<br />
+        むずかしい投資や節約のテクニックは使いません。<br />
+        「なぜお金が巡らないのか」を中学生でもわかる言葉でほどき、<br />
+        今日からの小さな行動に変えていく――そんな道のりを一緒に歩きます。
+      </p>
+
+      <div class="offer-card">
+        <p class="offer-card-tag">お金のブロックを外す 入門プログラム</p>
+        <h3 class="offer-card-title" id="offerTitle">お金のブロック解放ワークショップ</h3>
+        <ul class="offer-points">
+          <li>あなたの5大ブロックの“自分版”を特定する</li>
+          <li>「お金が巡らない因果」をやさしく図解で理解</li>
+          <li>今日からできる、心が軽くなる小さな一歩</li>
+          <li>持ち帰りワークシート「私のお金ブロックマップ」</li>
+        </ul>
+        <p class="offer-price" id="offerPrice">詳細は鑑定結果メール・メルマガでご案内します</p>
+        <a href="#shindan" class="btn btn-secondary">まずは無料鑑定から</a>
+        <p class="offer-disclaimer">
+          ※結果には個人差があります。特定の収入・金額や効果を保証するものではありません。<br />
+          自分のペースで、納得して進めていただける内容です。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== なぜ無料？／安心 ===== -->
+  <section class="trust">
+    <div class="container reveal">
+      <h2 class="section-title">安心して受け取っていただくために</h2>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h3>不安を煽りません</h3>
+          <p>「このままだと不幸になる」といった言い方はしません。今の不安の正体を、一緒にやさしく整理します。</p>
+        </div>
+        <div class="trust-item">
+          <h3>断定で保証しません</h3>
+          <p>「必ず金運が上がる」「絶対に稼げる」とは言いません。お金が入りやすい考え方と習慣を、一緒に育てます。</p>
+        </div>
+        <div class="trust-item">
+          <h3>その場で急かしません</h3>
+          <p>無理な勧誘や即決を迫ることはありません。持ち帰って、落ち着いて判断していただけます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="site-footer" id="policy">
+  <div class="container">
+    <p class="footer-brand">✦ 金脈鑑定</p>
+    <p class="footer-text">
+      本鑑定は、占い・自己理解を目的としたエンターテインメント／自己啓発コンテンツです。<br />
+      結果は個人差があり、特定の効果・収入・金額を保証するものではありません。
+    </p>
+    <p class="footer-links">
+      <a href="#policy">プライバシーポリシー（要追記）</a> ｜
+      <a href="#policy">特定商取引法に基づく表記（要追記）</a> ｜
+      <a href="#top">トップに戻る</a>
+    </p>
+    <p class="footer-copy">© <span id="year"></span> 金脈鑑定</p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
